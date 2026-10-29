@@ -59,7 +59,7 @@
     actual.enable    = false;
     karakeep.enable  = false;
     mealie.enable    = true;
-    freshrss.enable  = true;
+    freshrss.enable  = false;
     bentopdf.enable  = true;
 
     # Utility

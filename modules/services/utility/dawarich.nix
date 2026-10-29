@@ -71,7 +71,7 @@ in
       {
         title = "Dawarich";
         url = "https://dawarich.wurt.net";
-        check-url = "http://127.0.0.1:4010/api/v1/health";
+        check-url = "https://dawarich.wurt.net/api/v1/health";
         icon = "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/dawarich.svg";
       }
     ];
