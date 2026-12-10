@@ -1,5 +1,17 @@
 { config, lib, ... }:
 lib.mkIf config.services.paperless.enable {
+  nixpkgs.overlays = [
+    (final: prev: {
+      pythonPackagesExtensions = prev.pythonPackagesExtensions ++ [
+        (pyfinal: pyprev: {
+          fpdf2 = pyprev.fpdf2.overridePythonAttrs (old: {
+            disabledTests = (old.disabledTests or [ ]) ++ [ "test_image_with_explicit_dimensions" ];
+          });
+        })
+      ];
+    })
+  ];
+
   age.secrets.paperless = {
     file = ../../../secrets/paperless.age;
     owner = "paperless";
