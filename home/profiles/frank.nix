@@ -3,7 +3,7 @@
 {
   imports = [
     ../default.nix
-    ../desktop.nix
+    # ../desktop.nix
   ];
 
   home.username = "frank";

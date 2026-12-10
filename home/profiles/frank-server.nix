@@ -3,6 +3,7 @@
 {
   imports = [
     ../default.nix
+    ../programs/tools/beets.nix
   ];
 
   home.username = "frank";
@@ -17,6 +18,9 @@
     nh
     python3
     ripgrep
+    yt-dlp
+    wget
+    beets
   ];
 
   home.stateVersion = "24.11";
