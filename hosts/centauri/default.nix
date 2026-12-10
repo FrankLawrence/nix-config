@@ -71,6 +71,9 @@
     tailscale.enable = true;
   };
 
+  # Needs secrets/reitti.age first (see modules/services/utility/reitti.nix)
+  custom.reitti.enable = true;
+
   programs.bash = {
     interactiveShellInit = ''
       if [[ $(${pkgs.procps}/bin/ps --no-header --pid=$PPID --format=comm) != "fish" && -z ''${BASH_EXECUTION_STRING} ]]

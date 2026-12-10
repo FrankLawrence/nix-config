@@ -68,11 +68,17 @@
     ];
     casks = [
       "affinity"
+      "blender"
       "claude"
       "clop"
+      "inkscape"
       "librewolf"
       "ollama-app"
+      "pcsx2"
+      "readest"
       "signal"
+      "spotify"
+      "steam"
       "tailscale-app"
     ];
   };

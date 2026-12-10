@@ -10,7 +10,7 @@ let
     (old: {
       src = pkgs.fetchurl {
         inherit (old.src) url;
-        hash = "sha256-QKFPwISB+Ptzisn2qc8A3+jRXkmteGoYLHAi9D5IK48=";
+        hash = "sha256-gsXO272JA+uFdVZ0aLw7lGpTg770K40jhNOeYJqbpkk=";
       };
       nativeBuildInputs = [ pkgs._7zz ];
       unpackPhase = ''
@@ -36,7 +36,7 @@ in
   imports = [
     ../default.nix
     ../programs/terminal/fetch.nix
-    ../programs/terminal/kitty.nix
+    ../programs/terminal/kitty/kitty.nix
     ../programs/editors/neovim.nix
     ../programs/editors/zed.nix
     ../services/syncthing.nix
@@ -49,6 +49,7 @@ in
     inputs.helium.packages.${system}.helium
     alacritty
     bat
+    binsider
     colima
     devenv
     docker
@@ -64,6 +65,11 @@ in
     ghidra
     gnupg
     halloy
+    hledger
+    hledger-ui
+    hledger-web
+    hledger-iadd
+    hledger-fmt
     iina
     jujutsu
     karabiner-elements
@@ -74,13 +80,13 @@ in
     neovim
     nh
     obsidian
+    prismlauncher
     qbittorrent
     raycast
     ripgrep
     shottr
     signal-cli
     skimpdf
-    spotify
     starship
     thunderbird
     tldr

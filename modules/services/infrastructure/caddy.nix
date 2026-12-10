@@ -146,6 +146,7 @@ in
         extraConfig = mkProxy     "127.0.0.1:4020";
 	serverAliases = [ "ha.wurt.net" ];
       };
+      "reitti.wurt.net".extraConfig    = mkProxy          "127.0.0.1:4030";
     };
 
     environmentFile = config.age.secrets.caddy.path;

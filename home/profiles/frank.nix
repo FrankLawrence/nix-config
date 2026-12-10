@@ -79,6 +79,8 @@
     vscodium
     wireshark
     yt-dlp
+    rustnet
+    ratune
   ];
 
   home.stateVersion = "25.05";
