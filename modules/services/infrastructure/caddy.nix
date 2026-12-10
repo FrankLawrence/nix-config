@@ -143,6 +143,7 @@ in
       "adguard.wurt.net".extraConfig   = mkProtectedProxy "127.0.0.1:4000";
       "dawarich.wurt.net".extraConfig  = mkProxy          "127.0.0.1:4010";
       "home-assistant.wurt.net".extraConfig = mkProxy     "127.0.0.1:4020";
+      "reitti.wurt.net".extraConfig    = mkProxy          "127.0.0.1:4030";
     };
 
     environmentFile = config.age.secrets.caddy.path;

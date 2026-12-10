@@ -26,6 +26,7 @@ in
   "pgadmin.age".publicKeys             = users ++ systems;
   "pocket-id.age".publicKeys           = users ++ systems;
   "restic.age".publicKeys              = users ++ systems;
+  "reitti.age".publicKeys              = users ++ systems;
   "reverse-proxy.age".publicKeys       = users ++ systems;
   "slskd.age".publicKeys               = users ++ systems;
   "syncthing-centauri.age".publicKeys  = users ++ systems;
