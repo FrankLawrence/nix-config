@@ -16,7 +16,7 @@ lib.mkIf config.services.navidrome.enable {
       MusicFolder = "/srv/music";
       # Port = 5001;
       Port = 2000;
-      ScanSchedule = "@every 1h";
+      Scanner.Schedule = "@every 1h";
       Address = "127.0.0.1";
       DataFolder = "/var/lib/navidrome";
       CacheFolder = "/var/cache/navidrome";
