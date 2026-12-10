@@ -17,14 +17,7 @@ lib.mkIf config.services.home-assistant.enable {
       "shopping_list"
       "wled"
       "homekit"
-      # Only listed integrations get their Python libraries; a discovered
-      # device whose integration is missing never shows up in the UI
-      "apple_tv"
-      "onvif"
-      # Set up by onboarding
-      "met"
-      "radio_browser"
-      "google_translate"
+      # "apple_tv"
     ];
     openFirewall = true;
   };
