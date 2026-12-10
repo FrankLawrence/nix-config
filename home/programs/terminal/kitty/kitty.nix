@@ -1,10 +1,4 @@
 { pkgs, ... }:
-let
-  kittyIcon = pkgs.fetchurl {
-    url = "https://github.com/rose-pine/kitty/blob/main/icons/kitty.app.png";
-    sha256 = "sha256-akLj0TBhx31SROzwmUrSflHtQ1ydhI+RzFB82yxzVpo=";
-  };
-in
 {
   programs.kitty = {
     enable = true;
@@ -35,7 +29,7 @@ in
     };
   };
 
-  xdg.configFile."kitty/kitty.app.png".source = kittyIcon;
+  xdg.configFile."kitty/kitty.app.png".source = ./kitty.app.png;
   xdg.configFile."kitty/themes/rose-pine.conf".source = builtins.fetchurl {
     url = "https://github.com/kovidgoyal/kitty-themes/raw/refs/heads/master/themes/rose-pine.conf";
     sha256 = "1kkib4i1i673v7gcraga5cqaixibxvhnqaixamwy5hbkhd9qb20f";

@@ -42,13 +42,14 @@
     NH_DARWIN_FLAKE = "/Users/frank/nix-config/";
     NH_OS_FLAKE = "/home/frank/nix-config/";
     FZF_CTRL_R_OPTS = "--prompt 'Hist > '";
-    # FZF_DEFAULT_OPTS = ''
-    #   --color=fg:#908caa,bg:-1,hl:#ebbcba
-    #   --color=fg+:#e0def4,bg+:-1,hl+:#ebbcba
-    #   --color=border:#403d52,header:#31748f,gutter:-1
-    #   --color=spinner:#f6c177,info:#9ccfd8,separator:#403d52
-    #   --color=pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa
-    # '';
+    FZF_DEFAULT_OPTS = builtins.concatStringsSep " " [
+      "--color=fg:#908caa,bg:-1,hl:#ebbcba"
+      "--color=fg+:#e0def4,bg+:-1,hl+:#ebbcba"
+      "--color=border:#403d52,header:#31748f,gutter:-1"
+      "--color=spinner:#f6c177,info:#9ccfd8,separator:#403d52"
+      "--color=pointer:#c4a7e7,marker:#eb6f92,prompt:#908caa"
+    ];
+    LEDGER_FILE = "~/finances/main.journal";
   };
 
   xdg.configFile."fish/themes/rose-pine-auto.theme".source = ./rose-pine-auto.theme;
