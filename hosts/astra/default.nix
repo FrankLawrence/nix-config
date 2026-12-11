@@ -140,7 +140,7 @@
       width = 3.0;
     };
     aerospace = {
-      enable = true;
+      enable = false;
     };
   };
 

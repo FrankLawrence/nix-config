@@ -1,0 +1,16 @@
+- Add syncthing (local and remote) to glance
+- Add bentopdf to glance
+- Setup freshrss
+- Setup forgejo with oidc
+- Setup uptime kuma and notifications
+- Move manga & books to /srv/library
+- Test backup
+- Route syncthing to 127.0.0.1:8384
+- Enable automatic login for oidc services
+  - set in dawarich ALLOW_EMAIL_PASSWORD_LOGIN = "false";
+- Navidrome cli/tui
+- Periodic library scanning immich
+- Setup immich backup
+- File browser service for phone
+- Add feishin config to nix-config
+- Add SMB for iphone

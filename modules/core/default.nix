@@ -24,6 +24,7 @@
     git
     gopls
     htop
+    kitty.terminfo
     lazygit
     neovim
     pyright

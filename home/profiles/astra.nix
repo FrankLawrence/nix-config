@@ -34,12 +34,9 @@ let
 in
 {
   imports = [
-    ../default.nix
-    ../programs/terminal/fetch.nix
-    ../programs/terminal/kitty/kitty.nix
-    ../programs/editors/neovim.nix
-    ../programs/editors/zed.nix
-    ../services/syncthing.nix
+    ../modules/desktop
+    ../modules/cli
+    ../modules/services
   ];
 
   home.username = "frank";
