@@ -14,3 +14,4 @@
 - File browser service for phone
 - Add feishin config to nix-config
 - Add SMB for iphone
+- Add export LEDGER_FILE=~/finances/main.journal
