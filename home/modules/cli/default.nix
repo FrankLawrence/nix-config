@@ -1,5 +1,5 @@
 {
-  imoprts = [
+  imports = [
     ./bash.nix
     ./btop.nix
     ./fetch.nix
