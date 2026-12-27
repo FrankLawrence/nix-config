@@ -80,6 +80,7 @@
       "spotify"
       "steam"
       "tailscale-app"
+      "freecad"
     ];
   };
 
@@ -102,6 +103,7 @@
         showhidden = true;
         autohide-delay = 0.0;
         autohide-time-modifier = 0.5;
+        slow-motion-allowed = true;
         persistent-apps = [
           {
             app = "/Applications/Librewolf.app";
@@ -140,7 +142,7 @@
       width = 3.0;
     };
     aerospace = {
-      enable = true;
+      enable = false;
     };
   };
 

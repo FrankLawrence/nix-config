@@ -49,6 +49,7 @@
     jujutsu
     keepassxc
     lazyjournal
+    librewolf
     lnav
     localsend
     lolcat
@@ -60,17 +61,22 @@
     nh
     obsidian
     ollama-rocm
+    pcsx2
     picard
     pinentry-curses
     postman
-    python3
     qbittorrent
     qemu
+    ratune
+    readest
+    rustnet
     signal-cli
     signal-desktop
     spotify
     starship
+    steam
     superfile
+    tailscale
     thunderbird
     tor
     tor-browser
@@ -79,8 +85,6 @@
     vscodium
     wireshark
     yt-dlp
-    rustnet
-    ratune
   ];
 
   home.stateVersion = "25.05";

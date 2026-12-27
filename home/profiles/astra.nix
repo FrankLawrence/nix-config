@@ -34,12 +34,10 @@ let
 in
 {
   imports = [
-    ../default.nix
-    ../programs/terminal/fetch.nix
-    ../programs/terminal/kitty/kitty.nix
-    ../programs/editors/neovim.nix
-    ../programs/editors/zed.nix
-    ../services/syncthing.nix
+    ../modules/desktop/zed.nix
+    ../modules/desktop/kitty/kitty.nix
+    ../modules/cli
+    ../modules/services/syncthing.nix
   ];
 
   home.username = "frank";
@@ -66,10 +64,10 @@ in
     gnupg
     halloy
     hledger
+    hledger-fmt
+    hledger-iadd
     hledger-ui
     hledger-web
-    hledger-iadd
-    hledger-fmt
     iina
     jujutsu
     karabiner-elements
@@ -94,6 +92,7 @@ in
     wireshark
     yazi
     yt-dlp
+    zotero
     zoxide
 
     # langauge support
